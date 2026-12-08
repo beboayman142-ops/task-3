@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>تمرين عملي نتيجه الامتحان</title>
+</head>
+<body>
+    <h2>التحقق من نتيجه الطالب</h2>
+    <button onclick="SayHallo()">اضغط للترحيب</button>
+    <br><br>
+    <input type="number" id="score" placeholder="(100من) ادخل الدرجه">
+<button onclick="checkGrade()">عرض النتيجه</button>
+<p id="result">النتيجه:</p>
+<script> 
+    function SayHallo() {
+        alert("اهلا بك في صفحه النتائج");
+    }
+    function checkGrade(){
+    let degree=Number(document.getElementById("score").value);
+    if (degree >=50) {
+        document.getElementById("result").innerText="النتيجه:مبروك ناجح!";
+    } else{
+        document.getElementById("result").innerText="النتيجه:للاسف راسب"
+    }
+}
+</script>
+</body>
+</html>
